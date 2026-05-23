@@ -1,0 +1,4 @@
+# 忽略虚拟环境与敏感文件，防止它们被上传到 GitHub
+venv/
+.env
+__pycache__/
